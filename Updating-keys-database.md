@@ -29,3 +29,7 @@ itemID itemSuffix itemLevel battlePetSpeciesID
 * `battlePetSpeciesID`, usually 0, except when the item is a pet cage. In this case the `itemID` is `82800`, `itemSuffix` is 0, `itemLevel` is 1, and the value of `battlePetSpeciesID` is the pet's species id (obtainable by an internet search)
 
 You will need to update the number on the `timestamp = ` line to a value given by the `/dump time()` chat command in-game.
+
+# Features to assist
+
+[This addon](https://github.com/plusmouse/KeysTooltips/releases/download/1.0/KeysTooltips-1.0.zip) will cause the tooltip of any shopping list entry in Auctionator to show how many keys are found matching the search term. Useful when you want to know if an item is currently supported.
