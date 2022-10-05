@@ -27,3 +27,5 @@ itemID itemSuffix itemLevel battlePetSpeciesID
 * `itemSuffix`, usually 0, except for some gear, and hard to compute, easiest to borrow it from  another entry in the file of gear that's "of the" variant.
 * `itemLevel`, for anything but gear this is the first level at which the item is usable at, for gear it is the item level.
 * `battlePetSpeciesID`, usually 0, except when the item is a pet cage. In this case the `itemID` is `82800`, `itemSuffix` is 0, `itemLevel` is 1, and the value of `battlePetSpeciesID` is the pet's species id (obtainable by an internet search)
+
+You will need to update the number on the `timestamp = ` line to a value given by the `/dump time()` chat command in-game.
