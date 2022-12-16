@@ -10,7 +10,7 @@ Then search in the file from that point for the item ID you want to add to the d
 
 Then in your wow client run the chat command `/dump time()`
 
-This number will replace the number in the `timestamp =` line at the top of the file.
+Use the number that appears in your chat to replace the number in the `timestamp =` line at the top of the file.
 
 Reload and pbs should process the new keys.
 
