@@ -32,4 +32,4 @@ You will need to update the number on the `timestamp = ` line to a value given b
 
 # Features to assist
 
-[This addon](https://github.com/plusmouse/KeysTooltips/releases/download/1.0/KeysTooltips-1.0.zip) will cause the tooltip of any shopping list entry in Auctionator to show how many keys are found matching the search term. Useful when you want to know if an item is currently supported.
+[This addon](https://github.com/plusmouse/KeysTooltips/releases/download/1.1/KeysTooltips-1.1.zip) will cause the tooltip of any shopping list entry in Auctionator to show how many keys are found matching the search term. Useful when you want to know if an item is currently supported.
